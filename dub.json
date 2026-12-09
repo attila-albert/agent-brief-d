@@ -1,0 +1,9 @@
+{
+	"name": "agent-brief",
+	"description": "Write and check a six-line project brief before handing a task to an AI coding agent.",
+	"homepage": "https://ninjabuilder.app",
+	"authors": ["Ninja Builder Team"],
+	"copyright": "Copyright 2026, Ninja Builder Team",
+	"license": "MIT",
+	"targetType": "library"
+}
